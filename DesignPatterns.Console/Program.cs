@@ -1,4 +1,5 @@
 ﻿using DesignPatterns.Prototype.Serialization;
+using DesignPatterns.Strategy.DynamicStrategy;
 
 public class Program
 {
@@ -11,6 +12,7 @@ public class Program
 
         //FacetedBuilder_Example.Run();
         //BulkReplacement_Example.Run();
-        PrototypeSerialization_Example.Run();
+        //PrototypeSerialization_Example.Run();
+        DynamicStrategy_Example.Run();
     }
 }
